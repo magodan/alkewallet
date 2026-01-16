@@ -1,0 +1,53 @@
+/* ============================================================================
+   DEPOSIT PAGE - Estilos específicos del módulo de depósito
+   ============================================================================ */
+
+/* Título de la página de depósito - Mismo estilo que dashboard */
+#deposit-heading {
+    color: var(--color-navy);
+    font-weight: 700;
+    font-size: 2rem;
+    letter-spacing: -0.02em;
+    padding: 0;
+    margin: 0 0 2rem 0;
+    text-align: left;
+    width: 100%;
+}
+
+/* Saldo disponible */
+#available-balance {
+    font-size: 1.125rem;
+    font-weight: bold;
+    color: var(--color-blue);
+}
+
+/* Estilos del formulario de depósito */
+#deposit-form {
+    padding: 1.5rem 0;
+}
+
+#deposit-form .form-label {
+    font-weight: 600;
+    color: var(--color-navy);
+    margin-bottom: 0.5rem;
+}
+
+#deposit-form .form-control {
+    border: 0.0625rem solid var(--color-sea);
+    border-radius: 0.5rem;
+    padding: 1rem 1.25rem;
+    font-size: 1.125rem;
+    min-height: 3.5rem;
+    text-align: center;
+}
+
+#deposit-form .form-control:focus {
+    border-color: var(--color-blue);
+    box-shadow: 0 0 0 0.2rem rgba(41, 99, 116, 0.25);
+}
+
+#deposit-form input[type="number"]::-webkit-outer-spin-button,
+#deposit-form input[type="number"]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}

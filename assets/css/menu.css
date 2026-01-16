@@ -1,0 +1,427 @@
+/**
+ * Estilos visuales para menu.html (Dashboard)
+ * Paleta global: #0C2C55, #296374, #629FAD, #EDEDCE
+ * Bootstrap maneja la responsividad - Este archivo solo maneja estilos visuales
+ * Todos los valores están en rem para mejor accesibilidad
+ */
+
+/* ============================================================================
+   VARIABLES DE COLOR Y ESTILO - Paleta global
+   ============================================================================ */
+
+:root {
+    --color-navy: #0c2c55;
+    --color-blue: #296374;
+    --color-sea: #629fad;
+    --color-background: #F3F4F4;
+    --color-white: #ffffff;
+    --transparent: transparent;
+    --card-hover-shadow: 0 0.5rem 1rem rgba(12, 44, 85, 0.2);
+    --transition-speed: 0.3s;
+}
+
+/* ============================================================================
+   TIPOGRAFÍA - IBM Plex Sans
+   ============================================================================ */
+
+body {
+    background-color: #F3F4F4;
+    color: var(--color-navy);
+}
+
+/* ============================================================================
+   NAVBAR - Estilos con fondo blanco
+   ============================================================================ */
+
+/* Padre principal */
+.navbar {
+    background-color: var(--color-white) !important;
+    border: 0.0625rem  solid var(--color-sea);
+    box-shadow: 0 0.125rem 0.5rem rgba(12, 44, 85, 0.12);
+    border-radius: 0.75rem;
+}
+
+/* Hijos directos de .navbar */
+.navbar .container {
+    border: none;
+}
+
+.navbar-collapse {
+    border: none;
+}
+
+.navbar-nav {
+    align-items: center;
+    background-color: var(--color-white);
+}
+
+.navbar-brand {
+    /* Estilos base del brand */
+}
+
+/* Hijos de .navbar-brand */
+.navbar-brand h1 {
+    font-weight: 700;
+    color: var(--color-navy) !important;
+    transition: color var(--transition-speed);
+    background-color: transparent;
+}
+
+.navbar-brand:hover h1 {
+    color: var(--color-sea) !important;
+}
+
+/* Hijos de .navbar-nav (dentro de .nav-item) */
+.nav-link {
+    font-weight: 500;
+    color: var(--color-blue) !important;
+    transition: all var(--transition-speed);
+    border-radius: 0.3125rem;
+    background-color: transparent;
+}
+
+.nav-link:hover {
+    background-color: transparent;
+    color: var(--color-sea) !important;
+    font-weight: bold;
+}
+
+.nav-link.active {
+    color: var(--color-navy) !important;
+    background-color: transparent;
+    font-weight: 600;
+}
+
+/* Botón de cerrar sesión */
+.btn-logout {
+    background-color: transparent;
+    border: 0.125rem solid #dc3545;
+    color: #dc3545;
+    padding: 0.5rem 0.75rem;
+    border-radius: 0.5rem;
+    transition: all var(--transition-speed);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 0.5rem;
+}
+
+.btn-logout:hover {
+    background-color: #dc3545;
+    color: var(--color-white);
+    border-color: #dc3545;
+    transform: scale(1.05);
+}
+
+.btn-logout:focus {
+    box-shadow: 0 0 0 0.2rem rgba(220, 53, 69, 0.25);
+    outline: none;
+}
+
+.btn-logout i {
+    font-size: 1.25rem;
+}
+
+/* ============================================================================
+   MAIN CONTENT - Fondo Dark Mode
+   ============================================================================ */
+
+main {
+    background: linear-gradient(to bottom, var(--color-background) 0%, #f7f6e8 100%);
+    min-height: calc(100vh - 12.5rem);
+    padding: 3rem 0;
+}
+
+.container {
+    background-color: var(--color-white);
+    border: 0.0625rem solid var(--color-sea);
+    border-radius: 0.75rem;
+    box-shadow: 0 0.125rem 0.5rem rgba(12, 44, 85, 0.12);
+}
+
+/* ============================================================================
+   HEADINGS - Estilos minimalistas
+   ============================================================================ */
+
+#dashboard-heading {
+    font-weight: 700;
+    color: var(--color-navy);
+    font-size: 2rem;
+    letter-spacing: -0.02em;
+    padding: 0;
+    margin: 0 0 2rem 0;
+    text-align: left;
+    width: 100%;
+}
+
+#balance-heading,
+#actions-heading {
+    font-weight: 600;
+    color: var(--color-blue);
+    font-size: 1.125rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 1.5rem;
+}
+
+section[aria-labelledby] {
+    margin-bottom: 3rem;
+}
+
+/* ============================================================================
+   CARDS DE RESUMEN - Estilos Dark Mode con gradientes
+   ============================================================================ */
+
+/* Estilos generales de cards */
+.card {
+    background-color: var(--color-white);
+    border: 0.0625rem solid var(--color-sea);
+    border-radius: 0.75rem;
+    transition: all var(--transition-speed);
+    overflow: hidden;
+    height: 100%;
+    box-shadow: 0 0.125rem 0.5rem rgba(12, 44, 85, 0.08);
+}
+
+.card:hover {
+    box-shadow: var(--card-hover-shadow);
+    border-color: var(--color-blue);
+}
+
+.card-body {
+    padding: 1.5rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100%;
+}
+
+/* Cards de Resumen de Saldo y Acciones Rápidas - Alineación horizontal */
+/* Bootstrap maneja el grid, solo aseguramos que las columnas y cards se alineen */
+.balance-row > [class*="col-"],
+.actions-row > [class*="col-"] {
+    display: flex;
+    align-items: stretch;
+}
+
+.balance-row [class*="col-"] .card,
+.actions-row [class*="col-"] .card {
+    background-color: var(--color-white);
+    border: 0.125rem solid var(--color-sea);
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+}
+
+.balance-row [class*="col-"] .card .card-body,
+.actions-row [class*="col-"] .card .card-body {
+    width: 100%;
+    text-align: center;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 1.5rem;
+}
+
+.balance-row [class*="col-"] .card h3,
+.actions-row [class*="col-"] .card h3 {
+    color: var(--color-blue) !important;
+    text-align: center;
+    margin: 0 0 0.5rem 0;
+    width: 100%;
+    min-height: 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.balance-row [class*="col-"] .card p,
+.actions-row [class*="col-"] .card p {
+    color: var(--color-blue) !important;
+    text-align: center;
+    margin: 0;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Texto de los montos - Grandes, audaces y legibles */
+.card-body .h4 {
+    font-weight: 700;
+    font-size: 1.5rem;
+    margin: 0;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+    min-height: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-body .h6 {
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    opacity: 0.9;
+    font-weight: 600;
+    margin: 0 0 0.5rem 0;
+    min-height: 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1.4;
+}
+
+/* Saldo principal - Más grande y destacado */
+#saldoDisplay {
+    font-size: 1.5rem !important;
+    font-weight: 700 !important;
+    letter-spacing: -0.03em;
+    line-height: 1.1;
+}
+
+/* Montos de Total Ingresos y Total Egresos - Aumentados */
+#total-income,
+#total-expenses {
+    font-size: 1.125rem !important;
+    font-weight: 700 !important;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+}
+
+/* ============================================================================
+   CARDS DE ACCIONES RÁPIDAS - Estilos Dark Mode minimalistas
+   ============================================================================ */
+
+/* Enlaces de acciones rápidas - Asegurar que no afecten la alineación */
+.actions-row > [class*="col-"] > a.text-decoration-none {
+    display: flex;
+    height: 100%;
+    width: 100%;
+    transition: all var(--transition-speed);
+}
+
+.actions-row > [class*="col-"] > a.text-decoration-none:hover {
+    transform: translateY(-0.3125rem);
+}
+
+.actions-row > [class*="col-"] > a.text-decoration-none:hover .card {
+    box-shadow: var(--card-hover-shadow);
+    border-color: var(--color-blue) !important;
+}
+
+/* Cards de acciones */
+.card.h-100 {
+    background-color: var(--color-white);
+    border: 0.0625rem solid var(--color-sea);
+    transition: all var(--transition-speed);
+    cursor: pointer;
+}
+
+.card.h-100:hover {
+    border-color: var(--color-blue);
+    background-color: var(--color-background);
+    box-shadow: 0 0.5rem 1rem rgba(12, 44, 85, 0.18);
+}
+
+.card.h-100 .card-body {
+    padding: 2rem 1.5rem;
+}
+
+.card.h-100 h3 {
+    color: var(--color-navy);
+    font-weight: 600;
+    transition: all var(--transition-speed);
+    font-size: 1.25rem;
+}
+
+.card.h-100:hover h3 {
+    color: var(--color-blue);
+}
+
+.card.h-100 p {
+    color: var(--color-blue) !important;
+    font-size: 0.875rem;
+}
+
+/* ============================================================================
+   FOOTER - Estilos Dark Mode
+   ============================================================================ */
+
+footer {
+    background-color: var(--color-white) !important;
+    border-top: 0.125rem solid var(--color-sea);
+    color: var(--color-blue);
+    padding: 1rem 0;
+    margin-top: 3rem;
+}
+
+footer .container {
+    text-align: center;
+}
+
+footer p {
+    margin: 0;
+    color: var(--color-blue);
+}
+
+/* ============================================================================
+   ACCESIBILIDAD - Focus visible con colores del tema
+   ============================================================================ */
+
+.nav-link:focus,
+a.text-decoration-none:focus {
+    outline: 0.1875rem solid var(--color-sea);
+    outline-offset: 0.125rem;
+    border-radius: 0.3125rem;
+}
+
+/* ============================================================================
+   UTILIDADES ADICIONALES
+   ============================================================================ */
+
+/* Sombra suave para cards en hover */
+.shadow-sm {
+    transition: box-shadow var(--transition-speed);
+}
+
+.card:hover .shadow-sm {
+    box-shadow: var(--card-hover-shadow) !important;
+}
+
+/* Ajustes de texto para modo oscuro */
+.text-success {
+    color: var(--color-blue) !important;
+}
+
+.text-danger {
+    color: var(--color-navy) !important;
+}
+
+.text-primary {
+    color: var(--color-navy) !important;
+}
+
+/* Override de Bootstrap para modo oscuro */
+.bg-white {
+    background-color: var(--color-white) !important;
+}
+
+.bg-light {
+    background-color: var(--color-background) !important;
+}
+
+.navbar-light .navbar-nav .nav-link {
+    color: var(--color-blue);
+}
+
+.navbar-light .navbar-nav .nav-link:hover,
+.navbar-light .navbar-nav .nav-link.active {
+    color: var(--color-navy);
+}

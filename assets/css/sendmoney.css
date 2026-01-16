@@ -1,0 +1,77 @@
+/* ============================================================================
+   SENDMONEY PAGE - Estilos específicos del módulo de enviar dinero
+   ============================================================================ */
+
+/* Título de la página de enviar dinero - Mismo estilo que dashboard */
+#send-money-heading {
+    color: var(--color-navy);
+    font-weight: 700;
+    font-size: 2rem;
+    letter-spacing: -0.02em;
+    padding: 0;
+    margin: 0 0 2rem 0;
+    text-align: left;
+    width: 100%;
+}
+
+#available-balance {
+    font-size: 1.125rem;
+    font-weight: bold;
+    color: var(--color-blue);
+}
+
+/* Estilos del datalist de contactos */
+#contactos-list {
+    font-size: 0.875rem;
+    color: var(--color-navy);
+    margin-top: 0.5rem;
+    background-color: var(--color-background);
+    border: 0.0625rem solid var(--color-sea);
+    border-radius: 0.5rem;
+    padding: 0.625rem;
+    width: 100%;
+}
+
+#contactos-list option {
+    font-size: 0.875rem;
+    color: var(--color-navy);
+    background-color: var(--color-background);
+    border: 0.0625rem solid var(--color-sea);
+    border-radius: 0.5rem;
+    padding: 0.625rem;
+    width: 100%;
+}
+
+/* Estilos del formulario de envío */
+#send-money-form {
+    padding: 1.5rem 0;
+}
+
+#send-money-form .form-label {
+    font-weight: 600;
+    color: var(--color-navy);
+    margin-bottom: 0.5rem;
+}
+
+#send-money-form .form-control {
+    border: 0.0625rem solid var(--color-sea);
+    border-radius: 0.5rem;
+    padding: 1rem 1.25rem;
+    font-size: 1.125rem;
+    min-height: 3.5rem;
+}
+
+#send-money-form .form-control:focus {
+    border-color: var(--color-blue);
+    box-shadow: 0 0 0 0.2rem rgba(41, 99, 116, 0.25);
+}
+
+#send-money-form #contact-search {
+    background-color: var(--color-white);
+}
+
+#send-money-form input[type="number"]::-webkit-outer-spin-button,
+#send-money-form input[type="number"]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}

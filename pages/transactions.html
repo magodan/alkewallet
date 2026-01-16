@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Historial de transacciones - Alke Wallet">
+    <title>Transacciones - Alke Wallet</title>
+    <!-- Google Fonts - IBM Plex Sans -->
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- CSS general -->
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    <!-- CSS específico para menu (navbar, estructura) -->
+    <link rel="stylesheet" href="../assets/css/menu.css">
+    <!-- CSS específico para transacciones -->
+    <link rel="stylesheet" href="../assets/css/transactions.css">
+</head>
+
+<body>
+    <!-- Header con Navegación -->
+    <header role="banner">
+        <nav class="navbar navbar-expand-lg" role="navigation" aria-label="Navegación principal">
+            <div class="container">
+                <a class="navbar-brand" href="menu.html" aria-label="Alke Wallet - Ir al inicio">
+                    <h1 class="h4 mb-0 text-primary">Alke Wallet</h1>
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="menu.html" aria-label="Ir al dashboard">
+                                Dashboard
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="deposit.html" aria-label="Depositar fondos">
+                                Depositar
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="sendmoney.html" aria-label="Enviar dinero">
+                                Enviar
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="transactions.html" aria-label="Ver historial de transacciones">
+                                Transacciones
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <button class="btn btn-logout" type="button" id="logoutBtn" aria-label="Cerrar sesión">
+                                <i class="bi bi-box-arrow-right"></i>
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Contenido Principal -->
+    <main role="main">
+        <div class="container">
+            <div class="content-container">
+                <section aria-labelledby="transactions-heading">
+                    <h1 id="transactions-heading">Historial de Transacciones</h1>
+                    
+                    <div id="transactions-container">
+                        <!-- Las transacciones se cargarán aquí dinámicamente -->
+                        <div id="no-transactions" class="alert alert-info text-center d-none" role="alert">
+                            No hay transacciones registradas aún.
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer role="contentinfo">
+        <div class="container">
+            <p>&copy; 2026 Daniel Godoy R.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- JavaScript personalizado -->
+    <script src="../assets/js/transactions.js" defer></script>
+</body>
+
+</html>

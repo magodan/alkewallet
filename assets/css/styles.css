@@ -1,0 +1,106 @@
+/* ============================================================================
+   STYLES.CSS - Estilos generales compartidos para todo el proyecto
+   ============================================================================ */
+
+/* Reset CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ============================================================================
+   VARIABLES - Paleta de colores global
+   ============================================================================ */
+:root {
+    --color-navy: #0c2c55;
+    --color-blue: #296374;
+    --color-sea: #629fad;
+    --color-background: #F3F4F4;
+    --color-white: #ffffff;
+}
+
+/* ============================================================================
+   BASE - Estilos base del body y tipografía
+   ============================================================================ */
+body {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 1rem;
+    line-height: 1.5;
+    color: var(--color-navy);
+    background-color: var(--color-background);
+    min-height: 100vh;
+}
+
+/* ============================================================================
+   HEADER - Estilos generales del header
+   ============================================================================ */
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-top: 0.825rem;
+    padding-bottom: 0.825rem;
+}
+
+/* ============================================================================
+   MAIN - Contenedor principal
+   ============================================================================ */
+main {
+    padding: 1.25rem 0;
+}
+
+/* Contenedor principal unificado para todas las páginas */
+main .container {
+    max-width: 71.25rem;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+}
+
+/* Contenedor de contenido para páginas con formularios */
+.content-container {
+    max-width: 50rem;
+    margin: 0 auto;
+}
+
+/* ============================================================================
+   COMPONENTES - Cards y formularios compartidos
+   ============================================================================ */
+.card {
+    margin-bottom: 1.25rem;
+}
+
+.card-body label {
+    font-weight: bold;
+    font-size: 0.875rem;
+    margin-bottom: 0.3125rem;
+    color: var(--color-navy);
+}
+
+.card-body input {
+    padding: 0.625rem;
+    border: 0.0625rem solid var(--color-sea);
+    border-radius: 0.3125rem;
+    font-size: 0.875rem;
+    width: 100%;
+}
+
+.card-body small {
+    font-size: 0.75rem;
+    color: var(--color-blue);
+}
+
+/* ============================================================================
+   UTILIDADES - Botones
+   ============================================================================ */
+.btn-primary {
+    background-color: var(--color-blue);
+    border-color: var(--color-blue);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background-color: var(--color-navy);
+    border-color: var(--color-navy);
+}
